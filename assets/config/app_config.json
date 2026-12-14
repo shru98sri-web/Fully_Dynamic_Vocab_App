@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "app": {
+    "title": "Vocabulary AI-ML App",
+    "config_version": "1.0.0",
+    "backend_config_endpoint": "/app/config"
+  },
+  "api": {
+    "base_url": "http://localhost:8000",
+    "words_endpoint": "/words",
+    "config_endpoint": "/app/config",
+    "chat_endpoint": "/chat",
+    "timeout_seconds": 15
+  },
+  "theme": {
+    "primary": "#2563EB",
+    "secondary": "#EC4899",
+    "background": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "text": "#0F172A",
+    "muted": "#64748B",
+    "border": "#E2E8F0",
+    "font_family": "Roboto",
+    "corner_radius": 20
+  },
+  "navigation": [
+    {
+      "key": "dashboard",
+      "label": "Dashboard",
+      "icon": "dashboard_outlined",
+      "selected_icon": "dashboard"
+    },
+    {
+      "key": "test",
+      "label": "Test",
+      "icon": "quiz_outlined",
+      "selected_icon": "quiz"
+    },
+    {
+      "key": "voice",
+      "label": "Voice",
+      "icon": "mic_none",
+      "selected_icon": "mic"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "icon": "sticky_note_2_outlined",
+      "selected_icon": "sticky_note_2"
+    },
+    {
+      "key": "ml_training",
+      "label": "ML Training",
+      "icon": "psychology_outlined",
+      "selected_icon": "psychology"
+    },
+    {
+      "key": "studio",
+      "label": "Studio",
+      "icon": "hub_outlined",
+      "selected_icon": "hub"
+    },
+    {
+      "key": "scores",
+      "label": "Scores",
+      "icon": "download_outlined",
+      "selected_icon": "download"
+    },
+    {
+      "key": "ai_coach",
+      "label": "AI Coach",
+      "icon": "auto_awesome_outlined",
+      "selected_icon": "auto_awesome"
+    },
+    {
+      "key": "gemini_chat",
+      "label": "Gemini Chat",
+      "icon": "chat_bubble_outline",
+      "selected_icon": "chat"
+    }
+  ],
+  "features": {
+    "vocabulary": true,
+    "assessments": true,
+    "voice_tutor": true,
+    "notes": true,
+    "ml_training": true,
+    "studio": true,
+    "scores": true,
+    "ai_coach": true,
+    "gemini_chat": true,
+    "offline_cache": true,
+    "firebase_auth": true,
+    "push_notifications": true
+  },
+  "data": {
+    "primary_source": "backend",
+    "fallback": "bundled_json_then_local_cache",
+    "vocabulary_asset": "backend/vocab_250.json"
+  },
+  "ai": {
+    "provider": "backend",
+    "chat_path": "/chat"
+  },
+  "assessment": {
+    "max_history": 100
+  },
+  "sync": {
+    "enabled": true,
+    "strategy": "backend_first_cache_fallback"
+  }
+}

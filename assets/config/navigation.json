@@ -1,0 +1,56 @@
+[
+  {
+    "key": "dashboard",
+    "label": "Dashboard",
+    "icon": "dashboard_outlined",
+    "selected_icon": "dashboard"
+  },
+  {
+    "key": "test",
+    "label": "Test",
+    "icon": "quiz_outlined",
+    "selected_icon": "quiz"
+  },
+  {
+    "key": "voice",
+    "label": "Voice",
+    "icon": "mic_none",
+    "selected_icon": "mic"
+  },
+  {
+    "key": "notes",
+    "label": "Notes",
+    "icon": "sticky_note_2_outlined",
+    "selected_icon": "sticky_note_2"
+  },
+  {
+    "key": "ml_training",
+    "label": "ML Training",
+    "icon": "psychology_outlined",
+    "selected_icon": "psychology"
+  },
+  {
+    "key": "studio",
+    "label": "Studio",
+    "icon": "hub_outlined",
+    "selected_icon": "hub"
+  },
+  {
+    "key": "scores",
+    "label": "Scores",
+    "icon": "download_outlined",
+    "selected_icon": "download"
+  },
+  {
+    "key": "ai_coach",
+    "label": "AI Coach",
+    "icon": "auto_awesome_outlined",
+    "selected_icon": "auto_awesome"
+  },
+  {
+    "key": "gemini_chat",
+    "label": "Gemini Chat",
+    "icon": "chat_bubble_outline",
+    "selected_icon": "chat"
+  }
+]

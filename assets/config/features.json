@@ -1,0 +1,14 @@
+{
+  "vocabulary": true,
+  "assessments": true,
+  "voice_tutor": true,
+  "notes": true,
+  "ml_training": true,
+  "studio": true,
+  "scores": true,
+  "ai_coach": true,
+  "gemini_chat": true,
+  "offline_cache": true,
+  "firebase_auth": true,
+  "push_notifications": true
+}

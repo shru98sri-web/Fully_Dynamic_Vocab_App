@@ -1,0 +1,7 @@
+{
+  "base_url": "http://localhost:8000",
+  "words_endpoint": "/words",
+  "config_endpoint": "/app/config",
+  "chat_endpoint": "/chat",
+  "timeout_seconds": 15
+}

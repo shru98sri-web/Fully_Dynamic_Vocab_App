@@ -1,0 +1,4 @@
+{
+  "enabled": true,
+  "strategy": "backend_first_cache_fallback"
+}
